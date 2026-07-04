@@ -88,7 +88,7 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.aule.app"
+    namespace "com.aule"
     defaultConfig {
         applicationId "com.aule.app"
         minSdkVersion rootProject.ext.minSdkVersion
