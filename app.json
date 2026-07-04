@@ -1,7 +1,31 @@
 {
   "expo": {
     "name": "Aule",
-    "slug": "Aule",
-    "version": "1.0.0"
+    "slug": "aule",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aule.app"
+    },
+    "android": {
+      "package": "com.aule.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "plugins": [
+      "expo-dev-client"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e6095300-b310-40df-be70-f0e12d7330cb"
+      }
+    },
+    "owner": "leitof7"
   }
 }

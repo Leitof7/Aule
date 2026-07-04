@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "927623209975",
+    "project_id": "aule-app",
+    "storage_bucket": "aule-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:927623209975:android:7ee7efa8a2820c663784f2",
+        "android_client_info": {
+          "package_name": "com.aule.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkzepbk-d0toOwEMlHaTcEaOa1H9SZLSE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
